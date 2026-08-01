@@ -1,0 +1,235 @@
+/* Configuración básica para toda la página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0; 
+}
+
+/* --- BARRA LATERAL FLOTANTE --- */
+.redes-flotantes {
+    position: fixed; /* Esto hace que flote */
+    left: 0;
+    top: 50%; /* Lo centra verticalmente */
+    transform: translateY(-50%);
+    background-color: #333333; /* Gris oscuro */
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    z-index: 2000; /* Asegura que esté por encima de todo */
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.redes-flotantes a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 0;
+    font-size: 0.8em;
+    text-align: center;
+}
+
+/* --- HEADER Y NAVEGACIÓN --- */
+header {
+    background-color: #333333; 
+    color: white; 
+    position: sticky; /* ESTA ES LA MAGIA PARA QUE SE QUEDE FIJO */
+    top: 0;
+    z-index: 1000; /* Asegura que pase por encima de las imágenes al bajar */
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.2); /* Sombrita para separarlo del contenido al hacer scroll */
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    color: #ffffff; 
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+    font-size: 2.5em;
+}
+
+.busqueda-iconos input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+.menu-principal {
+    background-color: #222222; 
+    padding: 10px 0;
+}
+
+.menu-principal ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.menu-principal a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* --- BANNER (TÚNEL DE LIBROS) --- */
+.banner {
+    background-image: url('inserte url de la imagen del banner'); 
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.banner h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7); 
+}
+
+/* --- SECCIONES DE LIBROS --- */
+.seccion-libros {
+    padding: 40px 50px;
+    /* Damos un margen a la izquierda para que la barra flotante no tape los libros si la pantalla es muy chica */
+    padding-left: 80px; 
+}
+
+.titulo-rojo {
+    color: #a52a2a; 
+    margin-bottom: 20px;
+}
+
+.cuadricula-libros {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarjeta-libro {
+    width: 200px;
+    text-align: center;
+    background-color: white; 
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.tarjeta-libro img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.tarjeta-libro h4 {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.autor {
+    font-size: 0.8em;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.precio {
+    font-weight: bold;
+    color: #333;
+}
+
+.boton-rojo {
+    background-color: #a52a2a;
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 0.8em;
+    border: none;
+    cursor: pointer;
+}
+
+/* --- SECCIÓN CONÓCENOS --- */
+.conocenos {
+    display: flex;
+    padding: 40px 50px;
+    gap: 40px;
+    align-items: center;
+    background-color: white; 
+    margin: 0 50px 40px 80px; /* Margen izquierdo igual para respetar la barra flotante */
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.conocenos-texto {
+    flex: 1; 
+    line-height: 1.6;
+    color: #333;
+}
+
+.conocenos-imagen {
+    flex: 1;
+}
+
+.conocenos-imagen img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #333333; 
+    color: white;
+    padding: 40px 50px;
+    padding-left: 80px;
+}
+
+.footer-columnas {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.columna {
+    flex: 1;
+}
+
+.columna h4 {
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.columna ul {
+    list-style: none;
+}
+
+.columna ul li {
+    margin-bottom: 8px;
+}
+
+.columna a {
+    color: #cccccc; 
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.columna form input[type="email"] {
+    padding: 8px;
+    border: none;
+    border-radius: 3px;
+    width: 70%;
+}
